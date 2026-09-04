@@ -1,0 +1,5 @@
+target/
+out/
+data/converted/
+results/
+todo.md
