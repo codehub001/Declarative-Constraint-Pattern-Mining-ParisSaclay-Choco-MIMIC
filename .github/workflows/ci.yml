@@ -1,0 +1,28 @@
+name: Java CI & Cross-Validation
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Java 21 (Temurin)
+        uses: actions/setup-java@v4
+        with:
+          java-version: "21"
+          distribution: "temurin"
+          cache: "maven"
+
+      - name: Run zero-dependency build & AllTests
+        run: |
+          chmod +x build.sh
+          ./build.sh
+
+      - name: Run Maven compile & 3-way JUnit 5 cross-validation
+        run: mvn -B test
