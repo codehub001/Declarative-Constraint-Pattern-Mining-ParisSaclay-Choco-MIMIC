@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software or research report, please cite it as below."
+title: "From Frequent Pattern Mining to Declarative Constraint-Based Mining: Case Study on Hospital Care Pathways"
+authors:
+  - family-names: "Thieffry"
+    given-names: "Raphaël"
+  - family-names: "Qureshi"
+    given-names: "Muhammad Ameer"
+  - family-names: "Ali"
+    given-names: "Md Modassir"
+  - family-names: "Abusaqer"
+    given-names: "Yahia"
+institution:
+  name: "Université Paris-Saclay (M2 DKAI)"
+repository-code: "https://github.com/codehub001/Declarative-Constraint-Pattern-Mining-ParisSaclay-Choco-MIMIC"
+license: "MIT"
+year: 2026
